@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/ghanshyam974/LeetCode/tree/master/2295-replace-elements-in-an-array) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ghanshyam974/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -21,4 +22,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3983-subsequence-after-one-replacement](https://github.com/ghanshyam974/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
+## Math
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ghanshyam974/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Greedy
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ghanshyam974/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Sorting
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ghanshyam974/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->
