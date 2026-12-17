@@ -24,11 +24,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/ghanshyam974/LeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [1844-replace-all-digits-with-characters](https://github.com/ghanshyam974/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/ghanshyam974/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 ## Math
 |  |
 | ------- |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/ghanshyam974/LeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ghanshyam974/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
 |  |
@@ -46,4 +48,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ghanshyam974/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/ghanshyam974/LeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
 <!---LeetCode Topics End-->
