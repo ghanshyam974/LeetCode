@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/ghanshyam974/LeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [0509-fibonacci-number](https://github.com/ghanshyam974/LeetCode/tree/master/0509-fibonacci-number) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ghanshyam974/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
 |  |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0509-fibonacci-number](https://github.com/ghanshyam974/LeetCode/tree/master/0509-fibonacci-number) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ghanshyam974/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Matrix
 |  |
@@ -52,4 +54,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/ghanshyam974/LeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/ghanshyam974/LeetCode/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/ghanshyam974/LeetCode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
