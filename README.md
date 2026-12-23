@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/ghanshyam974/LeetCode/tree/master/0027-remove-element) |
+| [0035-search-insert-position](https://github.com/ghanshyam974/LeetCode/tree/master/0035-search-insert-position) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ghanshyam974/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/ghanshyam974/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ghanshyam974/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -80,4 +81,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1399-count-largest-group](https://github.com/ghanshyam974/LeetCode/tree/master/1399-count-largest-group) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ghanshyam974/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Binary Search
+|  |
+| ------- |
+| [0035-search-insert-position](https://github.com/ghanshyam974/LeetCode/tree/master/0035-search-insert-position) |
 <!---LeetCode Topics End-->
