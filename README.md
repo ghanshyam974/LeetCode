@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/ghanshyam974/LeetCode/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/ghanshyam974/LeetCode/tree/master/0035-search-insert-position) |
 | [0217-contains-duplicate](https://github.com/ghanshyam974/LeetCode/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/ghanshyam974/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ghanshyam974/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/ghanshyam974/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ghanshyam974/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -14,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/ghanshyam974/LeetCode/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/ghanshyam974/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [1399-count-largest-group](https://github.com/ghanshyam974/LeetCode/tree/master/1399-count-largest-group) |
 | [2295-replace-elements-in-an-array](https://github.com/ghanshyam974/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ghanshyam974/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -104,4 +106,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/ghanshyam974/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
+## Sliding Window
+|  |
+| ------- |
+| [0219-contains-duplicate-ii](https://github.com/ghanshyam974/LeetCode/tree/master/0219-contains-duplicate-ii) |
 <!---LeetCode Topics End-->
