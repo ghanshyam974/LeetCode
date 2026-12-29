@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0027-remove-element](https://github.com/ghanshyam974/LeetCode/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/ghanshyam974/LeetCode/tree/master/0035-search-insert-position) |
+| [0088-merge-sorted-array](https://github.com/ghanshyam974/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/ghanshyam974/LeetCode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/ghanshyam974/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0228-summary-ranges](https://github.com/ghanshyam974/LeetCode/tree/master/0228-summary-ranges) |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/ghanshyam974/LeetCode/tree/master/0027-remove-element) |
+| [0088-merge-sorted-array](https://github.com/ghanshyam974/LeetCode/tree/master/0088-merge-sorted-array) |
 | [3983-subsequence-after-one-replacement](https://github.com/ghanshyam974/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 ## String
 |  |
@@ -53,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/ghanshyam974/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/ghanshyam974/LeetCode/tree/master/0217-contains-duplicate) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ghanshyam974/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ghanshyam974/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
