@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/ghanshyam974/LeetCode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/ghanshyam974/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0228-summary-ranges](https://github.com/ghanshyam974/LeetCode/tree/master/0228-summary-ranges) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ghanshyam974/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ghanshyam974/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/ghanshyam974/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ghanshyam974/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/ghanshyam974/LeetCode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/ghanshyam974/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [1399-count-largest-group](https://github.com/ghanshyam974/LeetCode/tree/master/1399-count-largest-group) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ghanshyam974/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/ghanshyam974/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ghanshyam974/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Simulation
@@ -37,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0405-convert-a-number-to-hexadecimal](https://github.com/ghanshyam974/LeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0504-base-7](https://github.com/ghanshyam974/LeetCode/tree/master/0504-base-7) |
 | [1844-replace-all-digits-with-characters](https://github.com/ghanshyam974/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ghanshyam974/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ghanshyam974/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/ghanshyam974/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 ## Math
@@ -89,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1399-count-largest-group](https://github.com/ghanshyam974/LeetCode/tree/master/1399-count-largest-group) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ghanshyam974/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ghanshyam974/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Binary Search
 |  |
