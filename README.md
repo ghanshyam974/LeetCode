@@ -118,4 +118,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/ghanshyam974/LeetCode/tree/master/0219-contains-duplicate-ii) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/ghanshyam974/LeetCode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
