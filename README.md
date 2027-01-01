@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/ghanshyam974/LeetCode/tree/master/0035-search-insert-position) |
+| [0278-first-bad-version](https://github.com/ghanshyam974/LeetCode/tree/master/0278-first-bad-version) |
 ## Stack
 |  |
 | ------- |
@@ -122,4 +123,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/ghanshyam974/LeetCode/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ghanshyam974/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
